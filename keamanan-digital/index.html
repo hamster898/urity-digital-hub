@@ -3,13 +3,7 @@
 <html lang="id">
   <head>
     <meta charset="utf-8" />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GT-WF368TMP"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag("js", new Date());
-      gtag("config", "GT-WF368TMP");
-    </script>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
 
     <title>Keamanan Digital — Cara Melindungi Akun Online</title>
@@ -65,7 +59,7 @@
       <a class="skip-link visually-hidden" href="#main-content">Lewati ke konten utama</a>
       <div class="container header-inner">
         <a class="brand" href="/" aria-label="NAGA5000 Digital Hub, kembali ke beranda">
-          <img class="brand-logo" src="https://cdn.urity.org/logo/naga5000-logo.svg" alt="NAGA5000" width="124" height="32" />
+          <img class="brand-logo" src="https://cdn.urity.org/logo/naga5000-logo-288x133.webp" alt="NAGA5000" width="288" height="133" style="width:auto;height:32px" />
           <span class="brand-badge">HUB</span>
         </a>
 
@@ -253,7 +247,7 @@
         <div class="footer-grid">
           <div class="footer-brand">
             <a class="brand" href="/" aria-label="NAGA5000 Digital Hub, kembali ke beranda">
-              <img class="brand-logo" src="https://cdn.urity.org/logo/naga5000-logo.svg" alt="NAGA5000" width="124" height="32" />
+              <img class="brand-logo" src="https://cdn.urity.org/logo/naga5000-logo-288x133.webp" alt="NAGA5000" width="288" height="133" style="width:auto;height:32px" />
               <span class="brand-badge">HUB</span>
             </a>
             <p class="footer-desc">
@@ -288,7 +282,6 @@
               <li><a href="/faq/">FAQ &amp; Pusat Bantuan</a></li>
               <li><a href="/artikel/">Artikel &amp; Tips</a></li>
               <li><a href="/tentang/">Tentang Urity</a></li>
-              <li><a href="https://n5pedia.com/" target="_blank" rel="noopener">Sumber NAGA5000 (N5pedia)</a></li>
             </ul>
           </nav>
 
@@ -329,5 +322,26 @@
       </div>
     </footer>
       <script src="https://cdn.urity.org/assets/js/nav.js" defer></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+      gtag("config", "GT-WF368TMP");
+      (function(){
+        var loaded = false;
+        var events = ["pointerdown", "keydown", "scroll", "touchstart"];
+        function loadGtag(){
+          if (loaded) return;
+          loaded = true;
+          events.forEach(function(e){ window.removeEventListener(e, loadGtag, { passive: true }); });
+          var s = document.createElement("script");
+          s.async = true;
+          s.fetchPriority = "low";
+          s.src = "https://www.googletagmanager.com/gtag/js?id=GT-WF368TMP";
+          document.body.appendChild(s);
+        }
+        events.forEach(function(e){ window.addEventListener(e, loadGtag, { once: true, passive: true }); });
+      })();
+    </script>
   </body>
 </html>
